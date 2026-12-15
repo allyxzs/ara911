@@ -1,0 +1,7 @@
+# Configuração da demonstração do ARA 911 · Aprendizado Contínuo.
+# É este arquivo que a demo e os testes usam (embutido no binário).
+# Formato: chave=valor, uma por linha; linhas com # são comentários.
+passos=1000
+epsilon=0.10
+seed=911
+deriva=500
