@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#46523f"/>
+<line x1="0" y1="58" x2="820" y2="58" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="116" x2="820" y2="116" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="174" x2="820" y2="174" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="232" x2="820" y2="232" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="290" x2="820" y2="290" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="348" x2="820" y2="348" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="406" x2="820" y2="406" stroke="#3c4736" stroke-width="2"/>
+<line x1="0" y1="464" x2="820" y2="464" stroke="#3c4736" stroke-width="2"/>
+<rect x="30" y="24" width="760" height="382" fill="#6e4f30"/>
+<rect x="42" y="36" width="736" height="358" fill="#26312a"/>
+<text x="66" y="76" font-family="Georgia,serif" font-size="29" font-weight="bold" fill="#f2ecd8">ARA 911 · Aprendizado Contínuo</text>
+<text x="66" y="100" font-family="'Courier New',monospace" font-size="14" fill="#cfe0c0">quadro de treino — 1000 passos · epsilon 0,10 · seed 911 · deriva após o passo 500</text>
+<text x="754" y="76" text-anchor="end" font-family="'Courier New',monospace" font-size="15" fill="#e8c877">recompensa 668/1000 · média 0,668</text>
+<text x="754" y="100" text-anchor="end" font-family="'Courier New',monospace" font-size="15" fill="#e8c877">regret 156,20</text>
+<line x1="86.0" y1="308.0" x2="754.0" y2="308.0" stroke="#3d4a40" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="78.0" y="312.0" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#9db894">0</text>
+<line x1="86.0" y1="264.0" x2="754.0" y2="264.0" stroke="#3d4a40" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="78.0" y="268.0" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#9db894">0,25</text>
+<line x1="86.0" y1="220.0" x2="754.0" y2="220.0" stroke="#3d4a40" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="78.0" y="224.0" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#9db894">0,5</text>
+<line x1="86.0" y1="176.0" x2="754.0" y2="176.0" stroke="#3d4a40" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="78.0" y="180.0" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#9db894">0,75</text>
+<line x1="86.0" y1="132.0" x2="754.0" y2="132.0" stroke="#3d4a40" stroke-width="1" stroke-dasharray="4 5"/>
+<text x="78.0" y="136.0" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#9db894">1</text>
+<line x1="86.0" y1="132.0" x2="86.0" y2="308.0" stroke="#cfe0c0" stroke-width="2"/>
+<line x1="86.0" y1="308.0" x2="754.0" y2="308.0" stroke="#cfe0c0" stroke-width="2"/>
+<text x="86.0" y="328.0" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#9db894">0</text>
+<text x="420.0" y="328.0" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#9db894">500</text>
+<text x="754.0" y="328.0" text-anchor="middle" font-family="'Courier New',monospace" font-size="12" fill="#9db894">1000</text>
+<line x1="420.0" y1="132.0" x2="420.0" y2="308.0" stroke="#d98a80" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="420.0" y="124.0" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" font-weight="bold" fill="#d98a80">deriva 501</text>
+<line x1="453.4" y1="132.0" x2="453.4" y2="308.0" stroke="#e8c877" stroke-width="2"/>
+<text x="487.4" y="148.0" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" font-weight="bold" fill="#e8c877">detectada 550</text>
+<polyline points="99.4,211.2 112.7,206.8 126.1,220.0 139.4,206.8 152.8,211.2 166.2,206.8 179.5,213.7 192.9,214.5 206.2,216.1 219.6,216.5 233.0,213.6 246.3,214.9 259.7,217.3 273.0,217.5 286.4,217.7 299.8,215.1 313.1,212.2 326.5,210.2 339.8,207.5 353.2,205.5 366.6,203.2 379.9,203.2 393.3,202.0 406.6,201.7 420.0,200.3 433.4,201.7 446.7,204.0 460.1,205.9 473.4,204.5 486.8,203.6 500.2,202.7 513.5,201.0 526.9,200.5 540.2,199.8 553.6,199.6 567.0,198.2 580.3,197.6 593.7,196.8 607.0,196.1 620.4,195.4 633.8,194.5 647.1,194.4 660.5,193.6 673.8,193.2 687.2,192.8 700.6,192.5 713.9,191.7 727.3,191.0 740.6,190.7 754.0,190.4" fill="none" stroke="#f2ecd8" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="99.4,211.2 112.7,206.8 126.1,220.0 139.4,206.8 152.8,211.2 166.2,205.9 179.5,216.5 192.9,211.2 206.2,223.5 219.6,221.8 233.0,221.8 246.3,216.5 259.7,221.8 273.0,220.0 286.4,220.0 299.8,218.2 313.1,205.9 326.5,191.8 339.8,179.5 353.2,169.0 366.6,165.4 379.9,172.5 393.3,172.5 406.6,179.5 420.0,179.5 433.4,195.4 446.7,207.7 460.1,223.5 473.4,218.2 486.8,220.0 500.2,207.7 513.5,184.8 526.9,170.7 540.2,172.5 553.6,176.0 567.0,170.7 580.3,176.0 593.7,172.5 607.0,170.7 620.4,165.4 633.8,167.2 647.1,170.7 660.5,169.0 673.8,170.7 687.2,172.5 700.6,176.0 713.9,169.0 727.3,169.0 740.6,169.0 754.0,169.0" fill="none" stroke="#8fc97f" stroke-width="2" stroke-linejoin="round"/>
+<text x="86" y="352" font-family="'Courier New',monospace" font-size="13" fill="#f2ecd8">— média acumulada</text>
+<text x="300" y="352" font-family="'Courier New',monospace" font-size="13" fill="#8fc97f">— média da janela (100 passos)</text>
+<text x="86" y="376" font-family="'Courier New',monospace" font-size="13" fill="#cfe0c0">haltere 5 kg</text>
+<rect x="86" y="382" width="104" height="10" fill="#3d4a40"/>
+<rect x="86" y="382" width="6" height="10" fill="#9db894"/>
+<text x="224" y="376" font-family="'Courier New',monospace" font-size="13" fill="#cfe0c0">haltere 10 kg</text>
+<rect x="224" y="382" width="104" height="10" fill="#3d4a40"/>
+<rect x="224" y="382" width="104" height="10" fill="#e8c877"/>
+<text x="362" y="376" font-family="'Courier New',monospace" font-size="13" fill="#cfe0c0">haltere 15 kg</text>
+<rect x="362" y="382" width="104" height="10" fill="#3d4a40"/>
+<rect x="362" y="382" width="65" height="10" fill="#9db894"/>
+<text x="500" y="376" font-family="'Courier New',monospace" font-size="13" fill="#cfe0c0">haltere 20 kg</text>
+<rect x="500" y="382" width="104" height="10" fill="#3d4a40"/>
+<rect x="500" y="382" width="63" height="10" fill="#9db894"/>
+<text x="638" y="376" font-family="'Courier New',monospace" font-size="13" fill="#cfe0c0">haltere 25 kg</text>
+<rect x="638" y="382" width="104" height="10" fill="#3d4a40"/>
+<rect x="638" y="382" width="10" height="10" fill="#9db894"/>
+<text x="754" y="438" text-anchor="end" font-family="'Courier New',monospace" font-size="12" fill="#cfe0c0">127.0.0.1:9110 · 100% local · aprendizado de brinquedo</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="26" fill="#46523f"/>
+  <rect x="10" y="10" width="220" height="220" rx="20" fill="none" stroke="#f2ecd8" stroke-width="3" opacity="0.65"/>
+  <!-- escada de treino de madeira, degraus numerados a giz -->
+  <g>
+    <rect x="34" y="186" width="52" height="13" fill="#8a653c" stroke="#4a3420" stroke-width="2"/>
+    <rect x="66" y="156" width="52" height="13" fill="#96703f" stroke="#4a3420" stroke-width="2"/>
+    <rect x="98" y="126" width="52" height="13" fill="#a37a45" stroke="#4a3420" stroke-width="2"/>
+    <rect x="130" y="96" width="52" height="13" fill="#b0864e" stroke="#4a3420" stroke-width="2"/>
+    <rect x="162" y="66" width="52" height="13" fill="#bd9257" stroke="#4a3420" stroke-width="2"/>
+    <text x="76" y="197" text-anchor="end" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#f2ecd8">1</text>
+    <text x="108" y="167" text-anchor="end" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#f2ecd8">2</text>
+    <text x="140" y="137" text-anchor="end" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#f2ecd8">3</text>
+    <text x="172" y="107" text-anchor="end" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#ffe9a8">4</text>
+    <text x="204" y="77" text-anchor="end" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#ffe9a8">5</text>
+  </g>
+  <!-- atleta subindo com haltere -->
+  <g stroke-linecap="round">
+    <circle cx="158" cy="34" r="10" fill="#e8c39a" stroke="#4a3420" stroke-width="2"/>
+    <path d="M156 44 L150 68" stroke="#7c3f2a" stroke-width="8"/>
+    <path d="M150 68 L136 84 L134 96" stroke="#26312a" stroke-width="7" fill="none"/>
+    <path d="M150 68 L166 80 L172 94" stroke="#26312a" stroke-width="7" fill="none"/>
+    <path d="M154 50 L176 58" stroke="#e8c39a" stroke-width="6"/>
+    <path d="M154 50 L136 64" stroke="#e8c39a" stroke-width="6"/>
+  </g>
+  <!-- haltere de ferro na mão -->
+  <g>
+    <rect x="172" y="54" width="16" height="7" fill="#3d3d3d"/>
+    <circle cx="171" cy="57" r="10" fill="#262626" stroke="#101010" stroke-width="2"/>
+    <circle cx="189" cy="57" r="10" fill="#262626" stroke="#101010" stroke-width="2"/>
+  </g>
+  <!-- curva de recompensa a giz -->
+  <polyline points="36,222 76,214 116,218 150,204 186,196 214,190" fill="none" stroke="#8fc97f" stroke-width="4" stroke-linejoin="round"/>
+  <text x="120" y="34" text-anchor="middle" font-family="Georgia,serif" font-size="21" letter-spacing="3" fill="#f2ecd8">ARA 911</text>
+</svg>
